@@ -1,0 +1,5 @@
+*.winterlight
+Winterlight-*.html
+.DS_Store
+Thumbs.db
+__pycache__/

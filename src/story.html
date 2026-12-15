@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030e28">
+  <title>Winterlight · 星光圣诞树</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 0 20 12 32 12 22 20 26 32 16 24 6 32 10 20 0 12 12 12Z' fill='%23ffda8a'/%3E%3C/svg%3E">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="星光圣诞树">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="referrer" content="no-referrer">
+  <style id="winter-css">@@CSS@@</style>
+</head>
+<body>
+  <svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M5.5 10h-1A1.5 1.5 0 0 0 3 11.5v8A1.5 1.5 0 0 0 4.5 21h15a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5h-1"/></symbol>
+      <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 2v14m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 19V6a2 2 0 0 1 2-2h4l3 3h7a2 2 0 0 1 2 2v1M3 19l2-7h17l-2 7H3Z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+      <symbol id="i-burst" viewBox="0 0 24 24"><path d="m10 4 1.9 5.3L17 11l-5.1 1.8-1.9 5.4-1.8-5.4L3 11l5.2-1.7L10 4ZM19 2v5m-2.5-2.5h5M18 15v6m-3-3h6"/></symbol>
+      <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 2 5.7 9h3L4 14h3.5L3 19h18l-4.5-5H20l-4.7-5h3L12 2ZM12 19v3"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+      <symbol id="i-point" viewBox="0 0 24 24"><path d="M8 13V4a1.65 1.65 0 0 1 3.3 0v7-1a1.65 1.65 0 0 1 3.3 0v2-1a1.65 1.65 0 0 1 3.3 0v2.2a1.6 1.6 0 0 1 3.2 0V16c0 3-2.6 6-6 6h-3c-2 0-4-1-5-3l-4-5c-1.5-2.4.8-4.5 3-2.6L8 13Z"/></symbol>
+      <symbol id="i-fist" viewBox="0 0 24 24"><path d="M4 11V7a2.1 2.1 0 0 1 4.2 0v3-5a2.1 2.1 0 0 1 4.2 0v4-3a2.1 2.1 0 0 1 4.2 0v4-2.2a2 2 0 0 1 4 0V15a7 7 0 0 1-7 7H11a8 8 0 0 1-8-8v-1a2.4 2.4 0 0 1 2.5-2.4H11a2 2 0 0 1 0 4H8m4.4-6v2c0 3 4.2 3 4.2 0v-.9c0 4 4 4 4 1"/></symbol>
+      <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+      <symbol id="i-exit" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></symbol>
+      <symbol id="i-replay" viewBox="0 0 24 24"><path d="M3.5 10a8.5 8.5 0 1 1 1.8 7.5M3.5 4.5V10H9"/></symbol>
+      <symbol id="i-picture" viewBox="0 0 24 24"><path d="M12 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7M3 17l5-5a1.4 1.4 0 0 1 2 0l4 4 2-2a1.4 1.4 0 0 1 2 0l3 3M18.5 2.5v6M15.5 5.5h6"/><circle cx="12.5" cy="8.4" r="1"/></symbol>
+      <symbol id="i-hand" viewBox="0 0 24 24"><path d="M7.6 13.1V5.3a1.55 1.55 0 0 1 3.1 0V11 3.5a1.55 1.55 0 0 1 3.1 0v7.3-6a1.55 1.55 0 0 1 3.1 0v7-4.5a1.55 1.55 0 0 1 3.1 0v7.9a6.8 6.8 0 0 1-6.8 6.8h-.8c-3 0-4.8-1.8-6.2-4l-3.5-5.4c-1.3-2.2 1.3-3.5 2.6-2.1z"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="M7 7l-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+      <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 17V5l11-2v12M9 9l11-2"/><ellipse cx="6" cy="17.8" rx="3" ry="2.6"/><ellipse cx="17" cy="15.8" rx="3" ry="2.6"/></symbol>
+    </defs>
+  </svg>
+  <main id="stage" aria-label="星光圣诞树，可左右拖动旋转，点击照片放大">
+    <div id="sky"></div>
+    <canvas id="aurora" aria-hidden="true"></canvas>
+    <div id="vignette"></div>
+    <div id="shade"></div>
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <canvas id="jewels" aria-hidden="true"></canvas>
+    <div id="photos"></div>
+    <canvas id="light" aria-hidden="true"></canvas>
+    <canvas id="wish" role="img" aria-label="星光汇成的圣诞祝福"></canvas>
+    <canvas id="intro" aria-hidden="true"></canvas>
+  </main>
+  <header>
+    <div class="brand">
+      <svg class="flake" viewBox="-24 -24 48 48" aria-hidden="true">
+        <g id="arm"><path d="M0 0V-21M-5 -15l5 5 5-5M-3 -19l3 3 3-3M-4.2 -7.3 0 -5l4.2-2.3"/><path d="M0 -21v-.6" stroke-width="2.5"/></g>
+        <use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/><use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/><use href="#arm" transform="rotate(300)"/>
+      </svg>
+      <span>Winterlight</span>
+    </div>
+    <nav aria-label="播放设置">
+      <button id="share" aria-label="分享与导入" title="离线分享与导入" aria-haspopup="dialog"><svg><use href="#i-share"/></svg><span>分享</span></button>
+      <button id="sound" class="circle" title="播放音乐" aria-label="播放音乐"><svg><use href="#i-music"/></svg><span class="equalizer"><i></i><i></i><i></i><i></i><i></i></span></button>
+      <button id="replay" class="circle" title="重播动画" aria-label="重播动画"><svg><use href="#i-replay"/></svg></button>
+      <button id="full" class="circle" title="全屏" aria-label="全屏"><svg><use href="#i-full"/></svg></button>
+    </nav>
+  </header>
+  <aside id="editor" aria-label="动画代码窗口">
+    <div class="titlebar"><span class="dots"><i></i><i></i><i></i></span><span>christmas.js</span>
+      <button id="minimize" title="收起代码" aria-label="收起代码"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    </div>
+    <div id="lines" aria-hidden="true"></div>
+  </aside>
+  <button id="expand" class="circle" aria-label="显示代码" title="显示代码" hidden><svg><use href="#i-code"/></svg></button>
+  <footer>
+    <button id="import" title="可批量添加本地照片，首次导入会替换示例"><svg><use href="#i-picture"/></svg><span>添加照片</span></button>
+    <button id="mode" title="让圣诞树化作漫天照片"><svg><use href="#i-burst"/></svg><span>展开相册</span></button>
+    <button id="hands" title="张掌展开、食指看图、握拳收拢" aria-pressed="false"><svg><use href="#i-hand"/></svg><span>手势互动</span></button>
+  </footer>
+  <input id="files" type="file" multiple accept="image/*" hidden>
+  <div id="browsing" hidden>
+    <button id="prev" aria-label="上一张" class="circle"><svg><use href="#i-arrow"/></svg></button>
+    <span id="count" aria-live="polite"></span>
+    <button id="next" aria-label="下一张" class="circle"><svg><use href="#i-arrow"/></svg></button>
+  </div>
+  <button id="enableSound" hidden><svg><use href="#i-music"/></svg>轻触开启声音</button>
+  <div id="cue" hidden><svg><use href="#i-hand"/></svg><span></span></div>
+  <aside id="camera" hidden>
+    <video muted playsinline></video>
+    <button id="cameraOff" class="circle" aria-label="关闭摄像头"><svg><use href="#i-close"/></svg></button>
+    <span id="pose">请将手放入画面</span>
+  </aside>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="sharing" aria-labelledby="shareTitle">
+    <div class="sheet">
+      <div class="sheetHeader">
+        <div><h2 id="shareTitle">离线分享</h2><p id="offlineState" role="status">本机处理，不同步照片</p></div>
+        <button class="circle" id="dismiss" aria-label="关闭分享窗口"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <div class="shelf">
+        <select id="collections" aria-label="切换本机相册"></select>
+        <button id="newCollection">＋ 新建</button>
+        <button id="readCopy"><svg><use href="#i-folder"/></svg>导入相册</button>
+        <input id="incoming" type="file" hidden>
+      </div>
+      <div id="pickerBox">
+        <div class="pickerLine">
+          <span id="chosen"></span>
+          <button id="pickAll">全选</button>
+        </div>
+        <div id="choices" aria-label="选择要包含的照片"></div>
+      </div>
+      <div id="emptyLibrary">
+        <svg><use href="#i-picture"/></svg>
+        <p>把照片挂上树，再送给朋友。</p>
+        <button class="smallAction" id="addHere">选择照片</button>
+      </div>
+      <div id="saveOptions">
+        <button id="give" class="shareMain"><svg><use href="#i-share"/></svg><span>分享相册文件</span></button>
+        <button id="saveAlbum" class="shareSecond"><svg><use href="#i-save"/></svg>保存相册</button>
+      </div>
+      <button id="saveWeb" class="shareSecond"><svg><use href="#i-save"/></svg><span>下载独立网页</span></button>
+      <p id="exportStatus" role="status"></p>
+      <div class="advice">
+        <p><b>手机</b>　发送 .winterlight 文件，朋友在这里选「导入相册」，就能添加照片并继续分享。</p>
+        <p><b>电脑</b>　打开导出的 HTML 就能播放，无需安装。请只打开可信来源的网页。</p>
+        <p>副本互不同步，收件人可以查看和转发所选照片。</p>
+        <button id="installHere" hidden>安装到此设备</button>
+      </div>
+      <button id="eraseLocal" hidden>删除本机副本</button>
+    </div>
+  </dialog>
+  <img id="samples" src="@@PICTURES@@" hidden alt="">
+  <script id="albumPayload" type="application/octet-stream" data-id="@@KEY@@">@@PHOTOS@@</script>
+  <script id="pageSketch" type="text/plain">@@SHELL@@</script>
+  <script id="winter-app">@@PROGRAM@@</script>
+  <script type="text/plain" id="licenses">@@LICENSES@@</script>
+</body>
+</html>
