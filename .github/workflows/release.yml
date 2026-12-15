@@ -1,0 +1,30 @@
+name: Package offline download
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read the requested public revision
+        run: |
+          git init -q
+          git fetch -q --depth=1 "https://github.com/${GITHUB_REPOSITORY}.git" "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+      - name: Check the reproducible build and package only the blank app
+        run: |
+          python3 build.py
+          git diff --exit-code --quiet -- index.html sw.js
+          grep -q 'id="albumPayload" type="application/octet-stream" data-id="base"></script>' index.html
+          cp index.html Winterlight.html
+          sha256sum Winterlight.html
+      - name: Publish the standalone HTML
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v3.0.0 Winterlight.html --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" --latest --notes-file RELEASE.md \
+            --title 'Winterlight 3.0 · 星光圣诞树离线分享版'
