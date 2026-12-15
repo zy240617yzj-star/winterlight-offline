@@ -1,0 +1,17 @@
+{
+  "name": "Winterlight · 星光圣诞树 II",
+  "short_name": "星光圣诞树",
+  "description": "星光汇聚成圣诞树，挥手展开照片，重温冬日回忆。",
+  "lang": "zh-CN",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#030e28",
+  "theme_color": "#030e28",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
